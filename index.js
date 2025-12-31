@@ -293,7 +293,7 @@ S.UI = (function () {
     var cmd = '#';
 
     // CẤU HÌNH CHUỖI CHỮ (KHÔNG CÓ COUNTDOWN Ở ĐÂY)
-    var TEXT_SEQUENCE = 'HAPPY|NEW|YEAR|2026|CHÚC|NĂM|MỚI|VẠN|SỰ|NHƯ|Ý|❤|2026';
+    var TEXT_SEQUENCE = 'HAPPY|NEW YEAR|2026|CHÚC|NĂM MỚI|VẠN SỰ NHƯ Ý|TỈ SỰ NHƯ MƠ|❤|2026';
 
     function parseActions(str) { return (str || '').split('|').map(s => s.trim()).filter(Boolean); }
     function getValue(value) { return value && value.split(' ')[1]; }
